@@ -168,8 +168,8 @@ export default function LoginPage() {
           {/* Logo untuk tampilan mobile */}
           <div className="lg:hidden mb-8">
             <Image
-              src="/logo.jpeg"
-              alt="Logo Si-Pinter"
+              src="/template.png"
+              alt="Logo"
               width={60}
               height={60}
               className="rounded-lg shadow-sm"

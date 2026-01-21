@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Si-Pinter",
+  title: "ImunTrack",
   description: "Aplikasi Imunisasi Anak",
   icons: {
     icon: "/logo.ico",
