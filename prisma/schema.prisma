@@ -1,0 +1,36 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id   String @id @default(uuid())
+  nik  String @unique
+  name String
+  role String @default("user")
+
+  gender    String?
+  birthDate DateTime?
+  school    String?
+  class     String?
+
+  imunMR   String? // "Sudah" / "Belum"
+  imunDT   String?
+  imunTd   String?
+  imunTD   String?
+  imunHPV5 String?
+  imunHPV6 String?
+
+  status    String? // "Lengkap" / "Tidak Lengkap"
+  createdAt DateTime @default(now())
+}
